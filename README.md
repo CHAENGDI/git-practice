@@ -50,9 +50,15 @@
 
 \- 사용한 명령어 순서:
 
+&#x20; - mkdir git-practice
+
+&#x20; - cd git-practice
+
 &#x20; - git init
 
 &#x20; - git status
+
+&#x20; - New-Item README.md
 
 &#x20; - git add README.md
 
@@ -62,11 +68,13 @@
 
 &#x20; - git commit -m "docs: update interests"
 
+&#x20; - git remote add origin 원격저장소주소
+
+&#x20; - git push -u origin main
+
 &#x20; - git switch -c feature/profile
 
-&#x20; - git push -u origin feature/profile
-
-\- 생성한 브랜치명:
+&#x20; - git push -u origin feature/profile- 생성한 브랜치명:
 
 &#x20; - feature/profile
 
