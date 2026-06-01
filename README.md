@@ -96,9 +96,17 @@
 
 \- PR 제목:
 
+&#x20; - docs: add profile practice record
+
 \- PR 링크:
+
+&#x20; - https://github.com/CHAENGDI/git-practice/pull/1
 
 \- PR에서 수정한 내용:
 
+&#x20; - README.md에 Git CLI 실습 기록을 추가함
+
 \- Merge 여부:
+
+&#x20; - Merge 완료
 
