@@ -20,6 +20,8 @@
 
 \- AI
 
+\-DATA Science
+
 
 
 \## Git 명령어 정리
@@ -48,13 +50,39 @@
 
 \- 사용한 명령어 순서:
 
+&#x20; - git init
+
+&#x20; - git status
+
+&#x20; - git add README.md
+
+&#x20; - git commit -m "docs: create README template"
+
+&#x20; - git commit -m "docs: add self introduction"
+
+&#x20; - git commit -m "docs: update interests"
+
+&#x20; - git switch -c feature/profile
+
+&#x20; - git push -u origin feature/profile
+
 \- 생성한 브랜치명:
+
+&#x20; - feature/profile
+
+
 
 \- 커밋 메시지 3개:
 
+&#x20; - docs: create README template
+
+&#x20; - docs: add self introduction
+
+&#x20; - docs: update interests
+
 \- 어려웠던 점:
 
-
+&#x20; - Git 명령어의 순서와 브랜치 생성 후 push하는 과정이 헷갈렸다.
 
 \## PR 실습 기록
 
